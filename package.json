@@ -1,0 +1,25 @@
+{
+  "name": "dt003g---moment-1",
+  "version": "1.0.0",
+  "author": "Ängla Juliusson",
+  "license": "ISC",
+  "source": "src/index.html",
+  "scripts": {
+    "start": "parcel",
+    "build": "parcel build",
+    "publish": "dist"
+  },
+  "description": "",
+  "devDependencies": {
+    "@angular/cli": "^19.2.15",
+    "parcel": "^2.14.4",
+    "typescript": "^5.9.2"
+  },
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "engines": {
+    "node": ">= 12"
+  },
+  "dependencies": {
+    "save-dev": "^0.0.1-security"
+  }
+}
